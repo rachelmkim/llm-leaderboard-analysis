@@ -2,6 +2,7 @@ openai>=1.40.0
 google-genai>=1.0.0   # Gemini models in 2_preference_explanations.py/4_refine_preferences.py; pip install -U google-genai for the latest
 anthropic>=0.122.0    # Claude models in 2_preference_explanations.py/4_refine_preferences.py; pip install -U anthropic for the latest
 datasets>=2.19.0
+huggingface_hub>=0.23.0  # download_conversations.py
 pyarrow>=15.0.0
 pandas>=2.0.0
 tqdm>=4.66.0
